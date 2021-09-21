@@ -1,0 +1,4 @@
+- Download [BepInEx](https://github.com/BepInEx/BepInEx/releases) for your platform (linux or windows64)
+- Download [UltimateBuilder](https://github.com/notfood/UCH-UltimateBuilder/releases)
+- Uncompress both in UltimateChickenHorse folder found via `Steam -> Manage -> Browse Local Files`.
+- Run game! (Linux users need an additional step, follow instructions in BepInEx)
